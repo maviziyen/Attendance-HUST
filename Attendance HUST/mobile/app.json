@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Attendance HUST",
+    "slug": "attendance-hust",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "ACCESS_WIFI_STATE"]
+    }
+  }
+}
